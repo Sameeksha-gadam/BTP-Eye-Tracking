@@ -1,0 +1,12 @@
+# Tested on Windows 11, Python 3.13.5 (versions below are the ones the project was developed and tested with).
+# scikit-learn must match the version that pickled the models (1.9.0); a different version may fail to load them.
+mediapipe==1.0.0
+opencv-python==4.13.0.92
+numpy==2.4.4
+pandas==3.0.3
+scikit-learn==1.9.0
+scipy==1.18.0
+joblib==1.5.3
+matplotlib==3.10.8      # reports and figures
+pillow==12.2.0          # webcam preview in the control panel (and the opt-in overlay screen-capture test)
+# tkinter (overlay and control panel) and unittest come with the standard Python installer.

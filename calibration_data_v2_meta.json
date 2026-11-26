@@ -1,0 +1,77 @@
+{
+  "feature_set_version": "v2.0",
+  "feature_columns": [
+    "r_iris_px_x",
+    "r_iris_px_y",
+    "l_iris_px_x",
+    "l_iris_px_y",
+    "r_h_ratio",
+    "r_v_axis",
+    "r_v_lid",
+    "r_openness",
+    "l_h_ratio",
+    "l_v_axis",
+    "l_v_lid",
+    "l_openness",
+    "head_yaw",
+    "head_pitch",
+    "head_roll",
+    "face_x",
+    "face_y",
+    "face_scale",
+    "bs_eyeLookInLeft",
+    "bs_eyeLookOutLeft",
+    "bs_eyeLookUpLeft",
+    "bs_eyeLookDownLeft",
+    "bs_eyeLookInRight",
+    "bs_eyeLookOutRight",
+    "bs_eyeLookUpRight",
+    "bs_eyeLookDownRight"
+  ],
+  "feature_groups": {
+    "raw_iris": [
+      "r_iris_px_x",
+      "r_iris_px_y",
+      "l_iris_px_x",
+      "l_iris_px_y"
+    ],
+    "eye": [
+      "r_h_ratio",
+      "r_v_axis",
+      "r_v_lid",
+      "r_openness",
+      "l_h_ratio",
+      "l_v_axis",
+      "l_v_lid",
+      "l_openness"
+    ],
+    "head": [
+      "head_yaw",
+      "head_pitch",
+      "head_roll",
+      "face_x",
+      "face_y",
+      "face_scale"
+    ],
+    "blend": [
+      "bs_eyeLookInLeft",
+      "bs_eyeLookOutLeft",
+      "bs_eyeLookUpLeft",
+      "bs_eyeLookDownLeft",
+      "bs_eyeLookInRight",
+      "bs_eyeLookOutRight",
+      "bs_eyeLookUpRight",
+      "bs_eyeLookDownRight"
+    ]
+  },
+  "settings": {
+    "rounds": 3,
+    "samples_per_visit": 10,
+    "settle_s": 1.2,
+    "interval_s": 0.15,
+    "visit_timeout_s": 6.0,
+    "max_face_speed": 0.6,
+    "max_head_speed": 20.0,
+    "max_eye_speed": 0.6
+  }
+}

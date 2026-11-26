@@ -1,0 +1,52 @@
+# ---------------------------------------------------------------------------
+# PRIVATE DATA - never commit (personal calibration data, tracking logs,
+# session models, webcam images/videos)
+# ---------------------------------------------------------------------------
+# calibration datasets (personal eye/head features or iris coordinates)
+calibration_data*.csv
+calibration_data_session*
+iris_coordinates.csv
+posture_samples.csv
+# per-session calibrations, models, evaluations and tracking logs created by the app
+final_results/
+# historical result folders of the original project (contain personal logs)
+phase6_results/
+phase7_results/
+accuracy_improvement/
+verification_v2/
+presentation_graphs/
+# any tracking / evaluation log or session model wherever it ends up
+tracking_log.csv
+*_log.csv
+gaze_model_session*.pkl
+*_krr.pkl
+# raw webcam captures
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.jpg
+*.jpeg
+*.bmp
+captures/
+screenshots/
+
+# ---------------------------------------------------------------------------
+# Python / tooling
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+*.log
+Thumbs.db
+desktop.ini
+.DS_Store
+# Personal trained gaze models
+gaze_model.pkl
+phase5_results/gaze_model_v2.pkl
